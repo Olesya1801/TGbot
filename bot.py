@@ -10,7 +10,7 @@ from aiogram.types import (
 )
 
 # настройки
-TOKEN = os.environ.get("BOT_TOKEN")
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 
 # база фильмов
 movies = [
